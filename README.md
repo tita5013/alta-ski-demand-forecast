@@ -1,9 +1,10 @@
 # Forecasting Daily Skier Demand at Alta Ski Area
 
 IS 4487 Final Project – University of Utah, Fall 2026
+
 **Team:** Ilia Titov, Matthew Gutierrez, Andrew Buck, Isaac Marrs
 
-🎥 **Video presentation:** ADD YOUTUBE LINK HERE
+🎥 **Video presentation:** https://www.youtube.com/watch?v=A83cR10yPvs
 
 We forecast how many vehicles drive up Little Cottonwood Canyon (SR-210) each ski day. That number is a public stand-in for daily demand at Alta Ski Area. The forecast uses snow, weather and calendar features. We compare Linear Regression (with Lasso), Random Forest and Gradient Boosting, trained on the 2010-11 to 2022-23 seasons and tested on 2023-24 to 2025-26.
 
